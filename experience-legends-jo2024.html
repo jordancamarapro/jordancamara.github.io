@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mégastore JO Paris 2024 — Jordan Camara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav solid">
+    <div class="nav-inner">
+      <a href="index.html#top" class="mark">Jordan Camara</a>
+      <div class="nav-links">
+        <a href="index.html#apropos">À propos</a>
+        <a href="index.html#parcours">Parcours</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="detail-main wrap">
+    <a class="back-link" href="index.html#parcours">← Retour au parcours</a>
+
+    <header class="detail-head reveal">
+      <div class="org">Legends Hospitality · Paris</div>
+      <h1>Directeur de Magasin — Mégastore JO Paris 2024</h1>
+      <div class="detail-meta"><span>Juin 2024 — Septembre 2024</span><i class="dot"></i><span>Paris</span></div>
+      <p class="lead-para">Ouvrir et faire tourner le mégastore officiel des Jeux Olympiques, de zéro à pleine capacité, en quelques semaines.</p>
+    </header>
+<section class="role-stats reveal"><div class="rstat"><div class="rnum">137<b> %</b></div><div class="rlab">du CA prévisionnel atteint</div></div><div class="rstat"><div class="rnum">300</div><div class="rlab">collaborateurs managés</div></div><div class="rstat"><div class="rnum">&lt; 3 sem.</div><div class="rlab">pour ouvrir le mégastore</div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>Le contexte</h2><div><div class="prose"><p>Recruté pour lancer le magasin officiel des Jeux Olympiques de Paris 2024, j'ai monté l'opération de A à Z dans un calendrier extrêmement serré et un environnement à très fort volume.</p><p>Un projet hors norme : tout construire vite, bien, et tenir la cadence pendant toute la durée de l'événement.</p></div></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>Mes missions</h2><div><ul class="mission-list"><li><b>Ouverture éclair</b> — Mégastore officiel structuré et ouvert en moins de 3 semaines, avec des flux opérationnels cadrés dès le premier jour.</li><li><b>Recrutement &amp; montée en compétences</b> — 300 collaborateurs multilingues recrutés, formés et managés pour garantir une qualité de service optimale.</li><li><b>Pilotage en hypercroissance</b> — Priorités et plannings ajustés en temps réel pour absorber des pics d'affluence exceptionnels.</li><li><b>Dépassement des objectifs</b> — 137 % du chiffre d'affaires prévisionnel réalisé sur la période des Jeux.</li></ul><p class="note">À personnaliser : ajoute la surface du mégastore, le volume de visiteurs, le nombre de nationalités dans l'équipe ou le CA total réalisé.</p></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>Compétences mobilisées</h2><div><div class="chips"><span class="chip">Ouverture de site</span><span class="chip">Recrutement de masse</span><span class="chip">Management multilingue</span><span class="chip">Gestion des priorités</span><span class="chip">Conduite du changement</span></div></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>En images</h2><div><div class="gallery"><div class="gtile">Ajouter une photo</div><div class="gtile">Ajouter une photo</div><div class="gtile">Ajouter une photo</div></div><p class="note">Emplacement réservé : glisse ici des visuels du magasin, de l'équipe ou des temps forts pour rendre la fiche vivante.</p></div></div></section>
+
+    <nav class="pager"><a class="prev" href="experience-iris-galerie.html"><div class="pg-k">← Plus récent</div><div class="pg-t">Iris Galerie</div></a><a class="next" href="experience-swatch.html"><div class="pg-k">Plus ancien →</div><div class="pg-t">Swatch — Flagship n°1 France</div></a></nav>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year"></span> Jordan Camara — Directeur de Magasin</span>
+    <span>Disponible en Île-de-France</span>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(Math.min(i%3,2)*0.05)+'s';io.observe(el);});
+  </script>
+</body>
+</html>

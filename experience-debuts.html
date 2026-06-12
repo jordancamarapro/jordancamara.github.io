@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Les débuts — Foot Locker & Boulanger — Jordan Camara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav solid">
+    <div class="nav-inner">
+      <a href="index.html#top" class="mark">Jordan Camara</a>
+      <div class="nav-links">
+        <a href="index.html#apropos">À propos</a>
+        <a href="index.html#parcours">Parcours</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="detail-main wrap">
+    <a class="back-link" href="index.html#parcours">← Retour au parcours</a>
+
+    <header class="detail-head reveal">
+      <div class="org">Foot Locker · Béziers / Toulon — Boulanger · Béziers</div>
+      <h1>Shift Leader & Responsable de Rayon</h1>
+      <div class="detail-meta"><span>2013 — 2017</span><i class="dot"></i><span>Béziers · Toulon</span></div>
+      <p class="lead-para">Les fondations : la vente, l'équipe et le rayon — là où j'ai appris le métier du commerce.</p>
+    </header>
+<section class="detail-block reveal"><div class="block-grid"><h2>Le contexte</h2><div><div class="prose"><p>Avant Paris, j'ai construit mes bases sur le terrain : d'abord en alternance chez Boulanger, puis chez Foot Locker où je suis monté au poste de Shift Leader.</p><p>C'est là que j'ai pris le goût du management, de l'ouverture de magasin et de la performance commerciale.</p></div></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>Mes missions</h2><div><ul class="mission-list"><li><b>Foot Locker — Shift Leader</b> — Ouverture et mise en place d'un nouveau magasin selon les standards réseau ; formation au poste de chef d'équipe (gestion du magasin, ouverture / fermeture, animation).</li><li><b>Boulanger — Responsable de Rayon (alternance)</b> — Rayon photographie &amp; tablettes : animation des ventes, pilotage des performances, gestion des stocks et approvisionnements.</li><li><b>Relation client</b> — Conseil et fidélisation au service de l'atteinte des objectifs de chiffre d'affaires.</li></ul><p class="note">À personnaliser : ajoute un souvenir marquant ou un premier résultat dont tu es fier.</p></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>Compétences mobilisées</h2><div><div class="chips"><span class="chip">Vente</span><span class="chip">Gestion de rayon</span><span class="chip">Chef d'équipe</span><span class="chip">Gestion des stocks</span></div></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>En images</h2><div><div class="gallery"><div class="gtile">Ajouter une photo</div><div class="gtile">Ajouter une photo</div><div class="gtile">Ajouter une photo</div></div><p class="note">Emplacement réservé : glisse ici des visuels du magasin, de l'équipe ou des temps forts pour rendre la fiche vivante.</p></div></div></section>
+
+    <nav class="pager"><a class="prev" href="experience-foot-locker.html"><div class="pg-k">← Plus récent</div><div class="pg-t">Foot Locker — Champs-Élysées</div></a></nav>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year"></span> Jordan Camara — Directeur de Magasin</span>
+    <span>Disponible en Île-de-France</span>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(Math.min(i%3,2)*0.05)+'s';io.observe(el);});
+  </script>
+</body>
+</html>

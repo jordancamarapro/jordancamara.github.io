@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Foot Locker — Champs-Élysées — Jordan Camara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav solid">
+    <div class="nav-inner">
+      <a href="index.html#top" class="mark">Jordan Camara</a>
+      <div class="nav-links">
+        <a href="index.html#apropos">À propos</a>
+        <a href="index.html#parcours">Parcours</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="detail-main wrap">
+    <a class="back-link" href="index.html#parcours">← Retour au parcours</a>
+
+    <header class="detail-head reveal">
+      <div class="org">Foot Locker · Paris</div>
+      <h1>Assistant Manager — Flagship Champs-Élysées</h1>
+      <div class="detail-meta"><span>Octobre 2017 — Janvier 2020</span><i class="dot"></i><span>Paris</span></div>
+      <p class="lead-para">Faire tourner l'un des points de vente les plus fréquentés au monde, et ouvrir le premier Kids Foot Locker de France.</p>
+    </header>
+<section class="role-stats reveal"><div class="rstat"><div class="rnum">1er</div><div class="rlab">Kids Foot Locker de France</div></div><div class="rstat"><div class="rnum">Champs-Élysées</div><div class="rlab">flagship parmi les plus fréquentés</div></div><div class="rstat"><div class="rnum">Dès le 1er mois</div><div class="rlab">objectifs d'ouverture atteints</div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>Le contexte</h2><div><div class="prose"><p>Sur le flagship des Champs-Élysées, j'ai managé une équipe multilingue complète sur l'un des points de vente les plus fréquentés au monde.</p><p>Une période riche en ouvertures, où j'ai appris à structurer un lancement et à tenir un haut niveau d'exigence au quotidien.</p></div></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>Mes missions</h2><div><ul class="mission-list"><li><b>Management de flagship</b> — Équipe multilingue managée et formée sur un point de vente à très forte affluence.</li><li><b>Ouverture Kids Foot Locker</b> — Pilotage de l'ouverture du premier Kids Foot Locker en France : recrutement, formation et procédures opérationnelles.</li><li><b>Lancement du flagship</b> — Co-direction de l'ouverture du flagship Champs-Élysées : structuration des process et atteinte des objectifs dès le premier mois.</li><li><b>Animation commerciale</b> — Indicateurs de suivi mis en place pour renforcer la performance au quotidien.</li></ul><p class="note">À personnaliser : ajoute la taille de l'équipe, le CA du magasin ou le trafic journalier.</p></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>Compétences mobilisées</h2><div><div class="chips"><span class="chip">Management multilingue</span><span class="chip">Ouverture de magasin</span><span class="chip">Formation</span><span class="chip">Animation commerciale</span></div></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>En images</h2><div><div class="gallery"><div class="gtile">Ajouter une photo</div><div class="gtile">Ajouter une photo</div><div class="gtile">Ajouter une photo</div></div><p class="note">Emplacement réservé : glisse ici des visuels du magasin, de l'équipe ou des temps forts pour rendre la fiche vivante.</p></div></div></section>
+
+    <nav class="pager"><a class="prev" href="experience-credit-agricole.html"><div class="pg-k">← Plus récent</div><div class="pg-t">Crédit Agricole — Conseiller</div></a><a class="next" href="experience-debuts.html"><div class="pg-k">Plus ancien →</div><div class="pg-t">Les débuts — Foot Locker & Boulanger</div></a></nav>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year"></span> Jordan Camara — Directeur de Magasin</span>
+    <span>Disponible en Île-de-France</span>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(Math.min(i%3,2)*0.05)+'s';io.observe(el);});
+  </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Iris Galerie — Jordan Camara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav solid">
+    <div class="nav-inner">
+      <a href="index.html#top" class="mark">Jordan Camara</a>
+      <div class="nav-links">
+        <a href="index.html#apropos">À propos</a>
+        <a href="index.html#parcours">Parcours</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="detail-main wrap">
+    <a class="back-link" href="index.html#parcours">← Retour au parcours</a>
+
+    <header class="detail-head reveal">
+      <div class="org">Iris Galerie · Paris</div>
+      <h1>Directeur de Magasin</h1>
+      <div class="detail-meta"><span>Décembre 2024 — Présent</span><i class="dot"></i><span>Paris</span></div>
+      <p class="lead-para">Piloter la performance d'un point de vente premium tout en structurant la formation des équipes à l'échelle du réseau international.</p>
+    </header>
+<section class="detail-block reveal"><div class="block-grid"><h2>Le contexte</h2><div><div class="prose"><p>En poste depuis fin 2024, je dirige le magasin parisien et j'interviens comme référent formation au niveau international, au service de la montée en compétences des équipes du réseau.</p><p>Mon rôle conjugue le pilotage commercial quotidien et une mission transverse de formation, à la croisée du terrain et de la structuration.</p></div></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>Mes missions</h2><div><ul class="mission-list"><li><b>Pilotage commercial</b> — Animation de l'équipe de vente et suivi des indicateurs de performance au regard des stratégies commerciales régionales.</li><li><b>Formation à l'échelle du réseau</b> — Référent formation international : déploiement des programmes de montée en compétences pour les managers et les vendeurs.</li><li><b>Excellence opérationnelle</b> — Mise en place de processus visant à améliorer l'efficacité et la cohérence des équipes terrain.</li></ul><p class="note">À personnaliser : ajoute le nombre de personnes encadrées, les marchés couverts par ta mission de formation, ou un premier résultat marquant depuis ta prise de poste.</p></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>Compétences mobilisées</h2><div><div class="chips"><span class="chip">Pilotage des KPI</span><span class="chip">Formation réseau</span><span class="chip">Leadership terrain</span><span class="chip">Process opérationnels</span></div></div></div></section>
+<section class="detail-block reveal"><div class="block-grid"><h2>En images</h2><div><div class="gallery"><div class="gtile">Ajouter une photo</div><div class="gtile">Ajouter une photo</div><div class="gtile">Ajouter une photo</div></div><p class="note">Emplacement réservé : glisse ici des visuels du magasin, de l'équipe ou des temps forts pour rendre la fiche vivante.</p></div></div></section>
+
+    <nav class="pager"><span></span><a class="next" href="experience-legends-jo2024.html"><div class="pg-k">Plus ancien →</div><div class="pg-t">Mégastore JO Paris 2024</div></a></nav>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year"></span> Jordan Camara — Directeur de Magasin</span>
+    <span>Disponible en Île-de-France</span>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(Math.min(i%3,2)*0.05)+'s';io.observe(el);});
+  </script>
+</body>
+</html>
